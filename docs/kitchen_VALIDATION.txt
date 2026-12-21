@@ -1,0 +1,8 @@
+2026-11-16 / Isaac Sim 5.1.0 Full / Linux / RTX 4080
+PASS: Cold File Open -> native RTX Real-Time and actual viewport caustics.
+PASS: Native toolbar Play + Shift/left drag, Stop restoration, New -> Open -> repeat.
+PASS: 15 cabinet doors and refrigerator mechanisms, tested using native physics and bounded external forces.
+PASS: Relative asset dependencies and hashes. This package contains no project runtime scripts.
+Test observer/input code is development-only and is not included.
+Human acceptance of this new revision and testing on another computer remain pending.
+Read validation_summary.json for exact checks, scope and limitations.
